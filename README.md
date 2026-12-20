@@ -7,7 +7,7 @@
 
 I’m a designer and developer based in Denmark. I run [CARTIQO Labs](https://cartiqolabs.com/), where I build software for Discord communities and small businesses.
 
-[Portfolio](https://cartiqo.dk/) · [Work with me](https://cartiqo.xyz/commission) · [Email](mailto:hello@cartiqo.xyz)
+[CARTIQO portfolio](https://cartiqo.xyz/) · [Work with me](https://cartiqo.xyz/commission) · [Email](mailto:hello@cartiqo.xyz)
 
 ## Selected work
 
