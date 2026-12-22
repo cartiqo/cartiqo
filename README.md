@@ -14,14 +14,8 @@ I’m a designer and developer based in Denmark. I run [CARTIQO Labs](https://ca
 **[CARTIQO Bot](https://bot.cartiqo.app/) · Discord moderation**<br>
 I built a bot and dashboard that let moderators review a case, see the messages behind it and decide what to do next. The little robot above keeps watch over the night shift.
 
-**[Anchor](https://anchor.cartiqo.app/) · Server recovery**<br>
-What can you bring back after a server disappears? Anchor saves channels, roles and settings, and helps verified members rejoin a replacement server.
-
 **[Studio](https://cartiqolabs.com/studio/) · Design tools**<br>
 A role icon has to work at 16 pixels. I built Studio so you can check the small details before exporting icons, rank cards and banners from your browser.
-
-**[CARTIQO Works](https://cartiqo.works/) · Bookings and quotes**<br>
-I designed the quote flow around a customer opening a link on their phone. They can review the price and accept the job in a tap.
 
 ---
 
